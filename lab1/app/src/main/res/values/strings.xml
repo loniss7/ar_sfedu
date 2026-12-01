@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">AR Face Filters</string>
+    <string name="makeup">Makeup tutorial</string>
+    <string name="glasses">Glasses tutorial</string>
+    <string name="regions">Quiz tutorial</string>
+    <string name="face_landmarks">Face landmarks</string>
+    <string name="quiz_title">What animal are you?</string>
+    <string name="ar_starting">Запуск камеры…</string>
+    <string name="ar_unsupported">На этом устройстве недоступен ARCore или OpenGL ES 3.0.</string>
+    <string name="ar_install_required">Установите или обновите Сервисы Google Play для AR, затем перезапустите приложение.</string>
+    <string name="ar_app_update_required">Версия приложения несовместима с установленной версией ARCore.</string>
+    <string name="ar_session_error">Не удалось запустить AR-сессию. Перезапустите приложение.</string>
+    <string name="camera_permission_required">Для работы фильтров нужен доступ к камере.</string>
+    <string name="camera_permission_action">Разрешить доступ</string>
+    <string name="face_searching">Лицо вне кадра</string>
+    <string name="face_tracked">Лицо отслеживается</string>
+    <string name="filter_none">Без фильтра</string>
+    <string name="filter_dark_glasses">Тёмные очки</string>
+    <string name="filter_yellow_glasses">Жёлтые очки</string>
+    <string name="filter_mask">Маска</string>
+    <string name="filter_load_error">Не удалось загрузить фильтр «%1$s».</string>
+</resources>

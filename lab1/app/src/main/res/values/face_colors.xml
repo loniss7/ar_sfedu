@@ -1,0 +1,11 @@
+<resources>
+    <color name="face_camera_background">#101315</color>
+    <color name="face_overlay">#ED191E21</color>
+    <color name="face_outline">#677579</color>
+    <color name="face_button_idle">#292F32</color>
+    <color name="face_text">#F5F7F1</color>
+    <color name="face_status_idle">#BDC7C7</color>
+    <color name="face_status_warning">#FFD28B</color>
+    <color name="face_active">#D8F486</color>
+    <color name="face_active_text">#182001</color>
+</resources>
