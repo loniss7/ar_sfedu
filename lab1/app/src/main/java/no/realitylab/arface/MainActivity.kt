@@ -34,13 +34,17 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
         setContentView(R.layout.activity_main)
+
         permissionRequested = savedInstanceState?.getBoolean(KEY_PERMISSION_REQUESTED) == true
         selectedFilter = FaceFilter.values().firstOrNull {
             it.name == savedInstanceState?.getString(KEY_FILTER)
         } ?: FaceFilter.NONE
+
         trackingStatus = findViewById(R.id.tracking_status)
         cameraPermissionButton = findViewById(R.id.camera_permission)
+
         cameraPermissionButton.setOnClickListener {
             if (shouldShowRequestPermissionRationale(Manifest.permission.CAMERA)) {
                 requestCameraPermission()
@@ -49,6 +53,7 @@ class MainActivity : AppCompatActivity() {
                 startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, appUri))
             }
         }
+
         filterButtons = FaceFilter.values().associateWith { filter ->
             findViewById<Button>(filter.buttonId).apply {
                 setOnClickListener {
