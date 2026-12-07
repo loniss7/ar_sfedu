@@ -1,0 +1,7 @@
+<resources>
+    <string name="simulation_toggle">Симуляция геолокации</string>
+    <string name="simulation_on">СИМУЛЯЦИЯ ВКЛЮЧЕНА</string>
+    <string name="simulation_slider">Смещение от центра симуляции</string>
+    <string name="simulation_offset">Смещение %1$d м</string>
+    <string name="simulation_center">К центру метки</string>
+</resources>
