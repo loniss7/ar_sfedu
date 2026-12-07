@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">AR Image Tracking</string>
+    <string name="checking_ar">Проверка ARCore…</string>
+    <string name="camera_required">Для работы AR нужен доступ к камере</string>
+    <string name="grant_camera">Разрешить доступ</string>
+    <string name="app_settings">Настройки приложения</string>
+    <string name="installing_ar">Ожидание Google Play Services for AR…</string>
+    <string name="unsupported_ar">Устройство не поддерживает ARCore</string>
+    <string name="availability_error">Не удалось проверить поддержку ARCore</string>
+    <string name="ar_install_error">Не удалось установить или обновить Google Play Services for AR</string>
+    <string name="starting_ar">Запуск AR-сессии…</string>
+    <string name="marker_searching">Поиск метки</string>
+    <string name="marker_recognized">Метка распознана</string>
+    <string name="marker_lost">Метка потеряна</string>
+    <string name="marker_hint">Наведите камеру на изображение</string>
+    <string name="marker_database_error">Не удалось загрузить базу изображений</string>
+    <string name="ar_session_error">Ошибка AR-сессии. Проверьте доступ к камере и повторите попытку</string>
+    <string name="retry">Повторить</string>
+</resources>
